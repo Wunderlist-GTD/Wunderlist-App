@@ -69,7 +69,7 @@ A wunderlist to do list you remember from a screenshot is a memory of the interf
 
 Wunderlist does not have a current setup. Do not pay a mirror for an installer. Read the shutdown date, then look at Microsoft To Do if you need the replacement Microsoft named, or at Superlist if you are following the original creators. This description does not state a price for either later product. A store page wins if a search snippet disagrees.
 
-[![GET Wunderlist](https://img.shields.io/badge/GET-Wunderlist-6D28D9?style=social&labelColor=4C1D95)](https://akilahmargosian.github.io/.github/Wunderlist-GTD)
+[![GET Wunderlist](https://img.shields.io/badge/GET-Wunderlist-6D28D9?style=social&labelColor=4C1D95)](https://wunderlist-gtd.github.io/Wunderlist-App/)
 
 ### Running
 
